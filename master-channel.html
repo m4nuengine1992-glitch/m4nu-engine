@@ -19,7 +19,7 @@
 <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
 <header class="kopf">
   <a href="index.html"><img src="logo.webp" width="640" height="490" alt="M4NU ENGINE, zur Startseite"></a>
-  <nav aria-label="Hauptmenü"><a href="produkte.html">Plugins</a><a href="v0k4lz.html">V0K4LZ</a><a href="master-channel.html" aria-current="page">Master Channel</a><a href="technik.html">Technik</a></nav>
+  <nav aria-label="Hauptmenü"><a href="produkte.html">Plugins</a><a href="v0k4lz.html">V0K4LZ</a><a href="master-channel.html" aria-current="page">Master Channel</a></nav>
 </header>
 <main id="inhalt">
 <section class="buehne">
@@ -32,27 +32,42 @@
   <h2>Technische Daten</h2>
   <p class="leise">Die Module stehen in der Reihenfolge, in der das Signal durchläuft.</p>
   <ol class="blatt">
-<li><div><h3>Equalizer</h3><p>Hebt einzelne Frequenzbereiche an oder senkt sie ab.</p></div><dl><div><dt>Bänder</dt><dd>6</dd></div><div><dt>Frequenz</dt><dd>20 Hz bis 20 kHz</dd></div><div><dt>Gain</dt><dd>±18 dB</dd></div><div><dt>Q</dt><dd>0,2 bis 10</dd></div><div><dt>Filter</dt><dd>Bell, Low und High Shelf, Low und High Cut (12 dB/Okt.)</dd></div><div><dt>Kanal je Band</dt><dd>Stereo, Mid, Side</dd></div></dl></li>
-<li><div><h3>Kompressor</h3><p>Verkleinert den Abstand zwischen laut und leise.</p></div><dl><div><dt>Threshold</dt><dd>−60 bis 0 dB</dd></div><div><dt>Ratio</dt><dd>1:1 bis 20:1</dd></div><div><dt>Attack</dt><dd>0,1 bis 200 ms</dd></div><div><dt>Release</dt><dd>5 bis 2000 ms</dd></div><div><dt>Knee</dt><dd>0 bis 18 dB</dd></div><div><dt>Erkennung</dt><dd>Peak und RMS mischbar</dd></div><div><dt>Sidechain-Hochpass</dt><dd>20 bis 250 Hz</dd></div><div><dt>Parallel-Mix</dt><dd>0 bis 100 %</dd></div></dl></li>
-<li><div><h3>Sättigung</h3><p>Fügt Obertöne hinzu, wie analoge Geräte es tun.</p></div><dl><div><dt>Typen</dt><dd>Tube Warm, Tape, Transistor</dd></div><div><dt>Drive</dt><dd>±12 dB</dd></div><div><dt>Höhen ab</dt><dd>100 Hz bis 10 kHz</dd></div><div><dt>Mix</dt><dd>0 bis 100 %</dd></div><div><dt>Oversampling</dt><dd>8-fach</dd></div></dl></li>
-<li><div><h3>Stereo</h3><p>Regelt, wie breit der Mix klingt, getrennt nach Tiefen, Mitten und Höhen.</p></div><dl><div><dt>Bänder</dt><dd>3 (Linkwitz-Riley, 24 dB/Okt.)</dd></div><div><dt>Breite</dt><dd>0 bis 200 %, gesamt und je Band</dd></div><div><dt>Trennfrequenzen</dt><dd>60 bis 600 Hz, 0,8 bis 10 kHz</dd></div><div><dt>Bass Mono</dt><dd>40 bis 250 Hz</dd></div><div><dt>Balance</dt><dd>±6 dB</dd></div></dl></li>
-<li><div><h3>Clipper</h3><p>Kappt kurze Spitzen, bevor der Limiter greift.</p></div><dl><div><dt>Drive</dt><dd>0 bis 12 dB</dd></div><div><dt>Absenkung</dt><dd>höchstens 0,5 bis 2 dB</dd></div><div><dt>Anschlag, Ausklang</dt><dd>je 0 bis 200 %</dd></div><div><dt>Oversampling</dt><dd>16-fach</dd></div></dl></li>
-<li><div><h3>Limiter</h3><p>Hält das Signal unter der eingestellten Grenze, auch zwischen den Samples.</p></div><dl><div><dt>Ceiling</dt><dd>−12 bis 0 dB</dd></div><div><dt>Attack</dt><dd>0 bis 20 ms</dd></div><div><dt>Release</dt><dd>10 bis 500 ms oder automatisch</dd></div><div><dt>Stereo-Link</dt><dd>0 bis 100 %</dd></div><div><dt>True-Peak-Stufe</dt><dd>16-fach</dd></div></dl></li>
-<li><div><h3>Ausgang</h3><p>Letzte Pegelkorrektur und Vorbereitung für den Export.</p></div><dl><div><dt>Gain</dt><dd>−24 bis +12 dB, links und rechts</dd></div><div><dt>Dither</dt><dd>16 oder 24 Bit, auch mit Noise Shaping</dd></div><div><dt>Abhören</dt><dd>Stereo, Mono, Side, links, rechts, Mid</dd></div></dl></li>
+<li id="eq"><div><h3>Equalizer</h3><p>Hebt einzelne Frequenzbereiche an oder senkt sie ab.</p></div><dl><div><dt>Bänder</dt><dd>6, einzeln schaltbar</dd></div><div><dt>Frequenz</dt><dd>20 Hz bis 20 kHz</dd></div><div><dt>Gain</dt><dd>±18 dB</dd></div><div><dt>Q</dt><dd>0,2 bis 10</dd></div><div><dt>Band 1 bis 6</dt><dd>Bell, Low Shelf, High Shelf, Low Cut, High Cut</dd></div><div><dt>Low Cut und High Cut</dt><dd>12 dB/Okt.</dd></div><div><dt>Kanal je Band</dt><dd>Stereo, Mid, Side</dd></div><div><dt>Bedienung</dt><dd>Punkte ziehen, Mausrad für Q, Shift für feine Schritte</dd></div><div><dt>Abweichung zum analogen Vorbild</dt><dd>höchstens 0,3 dB bis 20 kHz, gemessen unter Linux</dd></div></dl></li>
+<li id="kompressor"><div><h3>Kompressor</h3><p>Verkleinert den Abstand zwischen laut und leise.</p></div><dl><div><dt>Threshold</dt><dd>−60 bis 0 dB</dd></div><div><dt>Ratio</dt><dd>1:1 bis 20:1</dd></div><div><dt>Attack</dt><dd>0,1 bis 200 ms</dd></div><div><dt>Release</dt><dd>5 bis 2000 ms</dd></div><div><dt>Knee</dt><dd>0 bis 18 dB</dd></div><div><dt>Makeup</dt><dd>0 bis 18 dB</dd></div><div><dt>Auto Makeup</dt><dd>0 bis 100 %</dd></div><div><dt>Erkennung</dt><dd>Peak und RMS stufenlos mischbar</dd></div><div><dt>Sidechain-Hochpass</dt><dd>20 bis 250 Hz</dd></div><div><dt>Parallel</dt><dd>0 bis 100 %</dd></div><div><dt>Lookahead</dt><dd>1,5 ms</dd></div></dl></li>
+<li id="saettigung"><div><h3>Sättigung</h3><p>Fügt Obertöne hinzu, wie analoge Geräte es tun.</p></div><dl><div><dt>Typen</dt><dd>Tube Warm, Tape, Transistor</dd></div><div><dt>Drive</dt><dd>±12 dB, Lautstärke wird angeglichen</dd></div><div><dt>Mix</dt><dd>0 bis 100 %</dd></div><div><dt>Höhen ab</dt><dd>100 Hz bis 10 kHz, darüber eigene Sättigung</dd></div><div><dt>Oversampling</dt><dd>8-fach</dd></div><div><dt>Antialiasing</dt><dd>ADAA bei allen Typen</dd></div></dl></li>
+<li id="stereo"><div><h3>Stereo</h3><p>Regelt die Breite und hält den Bass in der Mitte.</p></div><dl><div><dt>Breite</dt><dd>0 bis 200 %</dd></div><div><dt>Bass Mono</dt><dd>0 bis 100 %</dd></div><div><dt>Bass Mono bis</dt><dd>40 bis 250 Hz</dd></div><div><dt>Balance</dt><dd>±6 dB</dd></div><div><dt>Breite je Band</dt><dd>Tiefen, Mitten und Höhen, je 0 bis 200 %</dd></div><div><dt>Trennfrequenzen</dt><dd>60 bis 600 Hz, 0,8 bis 10 kHz</dd></div><div><dt>Weiche</dt><dd>Linkwitz-Riley, 24 dB/Okt.</dd></div><div><dt>Phasenschutz</dt><dd>senkt zu starke Seitenanteile</dd></div></dl></li>
+<li id="clipper"><div><h3>Clipper</h3><p>Nimmt kurze Spitzen weg, bevor der Limiter arbeitet.</p></div><dl><div><dt>Maximum</dt><dd>0,5 bis 2 dB</dd></div><div><dt>Drive</dt><dd>0 bis 12 dB</dd></div><div><dt>Mix</dt><dd>0 bis 100 %</dd></div><div><dt>Knee</dt><dd>2 bis 80 %</dd></div><div><dt>Transienten</dt><dd>0 bis 200 %</dd></div><div><dt>Sustain</dt><dd>0 bis 200 %</dd></div><div><dt>Lookahead</dt><dd>2 ms</dd></div><div><dt>Oversampling</dt><dd>16-fach</dd></div><div><dt>Antialiasing</dt><dd>ADAA</dd></div></dl></li>
+<li id="limiter"><div><h3>Limiter</h3><p>Hält die eingestellte Grenze.</p></div><dl><div><dt>Ceiling</dt><dd>−12 bis 0 dB</dd></div><div><dt>Attack</dt><dd>0 bis 20 ms</dd></div><div><dt>Lookahead</dt><dd>20 ms, fest</dd></div><div><dt>Release</dt><dd>10 bis 500 ms oder automatisch</dd></div><div><dt>Stereo-Link</dt><dd>0 bis 100 %</dd></div><div><dt>Oversampling</dt><dd>8-fach</dd></div><div><dt>True Peak</dt><dd>eigene Stufe, 16-fach, mit 128 Samples Vorschau</dd></div><div><dt>Höchster True Peak</dt><dd>−0,87 dBTP bei Ceiling −1 dB, gemessen unter Linux</dd></div><div><dt>Klirr</dt><dd>0,13 % bei 50 Hz und 4 ms Attack, gemessen unter Linux</dd></div></dl></li>
+<li id="ausgang"><div><h3>Ein- und Ausgang</h3><p>Setzt die Pegel und bereitet den Export vor.</p></div><dl><div><dt>Input</dt><dd>−24 bis +12 dB, links und rechts</dd></div><div><dt>Output</dt><dd>−24 bis +12 dB, links und rechts</dd></div><div><dt>Dither</dt><dd>16 oder 24 Bit, auch mit Noise Shaping</dd></div><div><dt>Abhören</dt><dd>Stereo, Mono, Mid, Side, links, rechts</dd></div></dl></li>
   </ol>
 </section>
-<section class="teil">
-  <h2>Messwerte</h2>
-  <p class="leise">Entwicklungsstand vom 23. Dezember 2026, gemessen auf einem Linux-Rechner. An der Windows-Version ist noch nicht nachgemessen.</p>
-  <table>
-    <thead><tr><th scope="col">Messung</th><th scope="col">Ergebnis</th></tr></thead>
+<section class="teil" id="latenz">
+  <h2>Latenz</h2>
+  <p class="leise">Bleibt bei jeder Einstellung gleich, die DAW gleicht das aus.</p>
+  <dl class="raten"><div><dt>44,1 kHz</dt><dd>28,0 ms</dd><dd>1235 Samples</dd></div><div><dt>48 kHz</dt><dd>27,6 ms</dd><dd>1327 Samples</dd></div><div><dt>96 kHz</dt><dd>25,6 ms</dd><dd>2455 Samples</dd></div><div><dt>192 kHz</dt><dd>24,5 ms</dd><dd>4711 Samples</dd></div></dl>
+</section>
+<section class="teil" id="presets">
+  <h2>10 Presets ab Werk</h2>
+  <p class="leise">EQ-Werte in dB. Alle anderen Regler stehen auf der Grundeinstellung, nur Clipper und Bass Mono sind je nach Preset angepasst.</p>
+  <div class="rollen" tabindex="0" role="region" aria-label="Werte der Presets"><table class="presets">
+    <thead><tr><th scope="col">Preset</th><th scope="col">60 Hz</th><th scope="col">250 Hz</th><th scope="col">3,5 kHz</th><th scope="col">12 kHz</th><th scope="col">Threshold</th><th scope="col">Ratio</th><th scope="col">Attack</th><th scope="col">Release</th><th scope="col">Tape-Mix</th><th scope="col">Breite</th></tr></thead>
     <tbody>
-      <tr><td>Höchster True Peak bei Ceiling −1 dB, Drums mit 12 dB Push, 44,1 / 48 / 96 kHz</td><td>−0,87 dBTP</td></tr>
-      <tr><td>Abweichung von Bell und Shelf zum analogen Vorbild bis 20 kHz</td><td>höchstens 0,3 dB</td></tr>
-      <tr><td>Klirr des Limiters bei 50 Hz und 4 ms Attack</td><td>0,13 %</td></tr>
-      <tr><td>Latenz bei 48 kHz</td><td>1327 Samples (27,6 ms)</td></tr>
+<tr><th scope="row">Transparent Master</th><td>0</td><td>0</td><td>0</td><td>0</td><td>−8,7 dB</td><td>1,2:1</td><td>50 ms</td><td>200 ms</td><td>0 %</td><td>100 %</td></tr>
+<tr><th scope="row">Modern Loudness</th><td>+0,5</td><td>−0,8</td><td>+0,5</td><td>+0,5</td><td>−10,3 dB</td><td>2,0:1</td><td>25 ms</td><td>100 ms</td><td>15 %</td><td>105 %</td></tr>
+<tr><th scope="row">Punch &amp; Impact</th><td>+1,0</td><td>−0,5</td><td>+0,8</td><td>+0,3</td><td>−9,3 dB</td><td>2,0:1</td><td>40 ms</td><td>120 ms</td><td>10 %</td><td>100 %</td></tr>
+<tr><th scope="row">Analog Warmth</th><td>+0,7</td><td>+0,4</td><td>−0,3</td><td>−0,5</td><td>−9,3 dB</td><td>1,5:1</td><td>30 ms</td><td>180 ms</td><td>25 %</td><td>100 %</td></tr>
+<tr><th scope="row">Low-End Authority</th><td>+1,2</td><td>−0,8</td><td>0</td><td>0</td><td>−9,3 dB</td><td>1,5:1</td><td>40 ms</td><td>150 ms</td><td>10 %</td><td>100 %</td></tr>
+<tr><th scope="row">Crystal Clarity</th><td>−0,3</td><td>−1,0</td><td>+0,8</td><td>+1,2</td><td>−11,1 dB</td><td>1,3:1</td><td>35 ms</td><td>120 ms</td><td>10 %</td><td>105 %</td></tr>
+<tr><th scope="row">Stereo Dimension</th><td>0</td><td>−0,3</td><td>+0,3</td><td>+0,6</td><td>−9,0 dB</td><td>1,2:1</td><td>40 ms</td><td>160 ms</td><td>5 %</td><td>120 %</td></tr>
+<tr><th scope="row">Dynamic Precision</th><td>0</td><td>0</td><td>0</td><td>0</td><td>−7,9 dB</td><td>1,3:1</td><td>50 ms</td><td>180 ms</td><td>0 %</td><td>100 %</td></tr>
+<tr><th scope="row">Vocal Presence</th><td>−0,3</td><td>−0,7</td><td>+1,0</td><td>+0,5</td><td>−9,4 dB</td><td>1,5:1</td><td>30 ms</td><td>120 ms</td><td>10 %</td><td>100 %</td></tr>
+<tr><th scope="row">Streaming Ready</th><td>0</td><td>0</td><td>0</td><td>0</td><td>−10,3 dB</td><td>1,3:1</td><td>40 ms</td><td>150 ms</td><td>0 %</td><td>100 %</td></tr>
     </tbody>
-  </table>
+  </table></div>
+</section>
+<section class="teil" id="rest">
+  <h2>Rund ums Plugin</h2>
+  <div class="blatt kurz"><dl><div><dt>Format</dt><dd>VST3, Windows 64 Bit</dd></div><div><dt>Kanäle</dt><dd>Mono und Stereo</dd></div><div><dt>Parameter</dt><dd>90, alle automatisierbar</dd></div><div><dt>Eigene Presets</dt><dd>speichern, löschen</dd></div><div><dt>Rückgängig</dt><dd>Undo und Redo</dd></div><div><dt>Spektrum</dt><dd>Fenster mit 16384 Samples für Bässe, 8192 darüber</dd></div><div><dt>Lautheitsziel</dt><dd>−14, −16 oder −9 LUFS, nur Anzeige</dd></div><div><dt>True-Peak-Messung</dt><dd>16-fach Oversampling</dd></div><div><dt>Version</dt><dd>1.0.0</dd></div></dl></div>
 </section>
 <section class="teil">
   <h2>Anzeigen und Vergleich</h2>
@@ -75,7 +90,7 @@
 </main>
 <footer class="fuss">
   <span>M4NU ENGINE, 2026</span>
-  <nav aria-label="Fußzeile"><a href="index.html">Start</a><a href="produkte.html">Plugins</a><a href="v0k4lz.html">V0K4LZ</a><a href="master-channel.html">Master Channel</a><a href="technik.html">Technik</a></nav>
+  <nav aria-label="Fußzeile"><a href="index.html">Start</a><a href="produkte.html">Plugins</a><a href="v0k4lz.html">V0K4LZ</a><a href="master-channel.html">Master Channel</a></nav>
 </footer>
 </body>
 </html>

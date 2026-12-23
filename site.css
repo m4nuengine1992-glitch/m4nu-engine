@@ -136,3 +136,16 @@ code{font:inherit;color:var(--gold-hell);overflow-wrap:anywhere}
   .zahlen dd{font-size:1.9rem}
 }
 .auftakt .motto{color:var(--text)}
+/* V0K4LZ: Latenz und Presets */
+.blatt li{scroll-margin-top:20px}
+.raten{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(18px,3vw,48px);margin-top:36px}
+.raten dt,.raten dd+dd{color:var(--leise);font-size:15px}
+.raten dd{font-size:clamp(1.7rem,3vw,2.6rem);font-weight:300;letter-spacing:-.02em;line-height:1.25}
+.raten dd+dd{font-weight:400;letter-spacing:0}
+.rollen{overflow-x:auto;margin-top:34px}
+.presets{margin:0;min-width:940px;font-size:15px}
+.presets th,.presets td{padding:11px 14px 11px 0;white-space:nowrap}
+.presets thead th{border:0}
+.presets tbody th{color:var(--text)}
+.presets tbody td:last-child{color:var(--leise)}
+@media(max-width:760px){.raten{grid-template-columns:repeat(2,minmax(0,1fr))}}

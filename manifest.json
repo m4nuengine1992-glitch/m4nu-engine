@@ -1,0 +1,14 @@
+{
+  "name": "M4NN4M",
+  "short_name": "M4NN4M",
+  "description": "Kostenlose Audio-Plugins für deine Stimme und deinen fertigen Song. Für Windows.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0e10",
+  "theme_color": "#0b0e10",
+  "lang": "de",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,6 +1,19 @@
 {
   "redirects": [
-    { "source": "/as1-pack.html", "destination": "/as1-pac.html", "permanent": false },
-    { "source": "/as1-pack.webp", "destination": "/as1-pac.webp", "permanent": false }
-  ]
+    {
+      "source": "/as1-pack.html",
+      "destination": "/as1-pac.html",
+      "permanent": false
+    },
+    {
+      "source": "/as1-pack.webp",
+      "destination": "/as1-pac.webp",
+      "permanent": false
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "claude/as1-0.66.0": false
+    }
+  }
 }

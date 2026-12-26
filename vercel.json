@@ -9,12 +9,11 @@
       "source": "/as1-pack.webp",
       "destination": "/as1-pac.webp",
       "permanent": false
+    },
+    {
+      "source": "/AS1-PACK-Setup-0.55.1.exe",
+      "destination": "/AS1-PAC-Setup-0.69.0.exe",
+      "permanent": false
     }
-  ],
-  "git": {
-    "deploymentEnabled": {
-      "claude/as1-0.66.0": false,
-      "claude/as1-0.69.0": false
-    }
-  }
+  ]
 }

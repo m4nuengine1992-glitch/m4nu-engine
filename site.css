@@ -111,6 +111,7 @@ code{font:inherit;color:var(--akzent-hell);overflow-wrap:anywhere}
 .paar{position:relative;padding:0 var(--rand) clamp(60px,9vw,140px)}
 .paar .bild:first-child{width:74%}
 .paar .bild:last-child{position:absolute;right:var(--rand);bottom:0;width:52%;box-shadow:0 30px 80px #000c}
+.paar.mit-abstand{padding-top:clamp(28px,4vw,48px)}
 /* Übersicht */
 .schau{display:grid;gap:clamp(80px,11vw,170px);padding:0 var(--rand)}
 .schau a{color:var(--text);text-decoration:none;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:0 clamp(28px,5vw,80px)}

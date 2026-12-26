@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/as1-pack.html", "destination": "/as1-pac.html", "permanent": false },
+    { "source": "/as1-pack.webp", "destination": "/as1-pac.webp", "permanent": false }
+  ]
+}

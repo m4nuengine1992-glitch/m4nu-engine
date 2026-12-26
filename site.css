@@ -152,3 +152,31 @@ code{font:inherit;color:var(--akzent-hell);overflow-wrap:anywhere}
 .presets tbody th{color:var(--text)}
 .presets tbody td:last-child{color:var(--leise)}
 @media(max-width:760px){.raten{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Plugin-Menü mit Karten */
+.kopf{position:relative;z-index:5}
+.menue summary{display:flex;align-items:center;gap:9px;padding:12px 0;color:var(--leise);cursor:pointer;list-style:none}
+.menue summary::-webkit-details-marker{display:none}
+.menue summary::after{content:"";width:7px;height:7px;margin-top:-4px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg)}
+.menue[open] summary::after{margin-top:4px;transform:rotate(225deg)}
+.menue summary:hover,.menue[open] summary,.menue summary.aktiv{color:var(--text)}
+.menue summary.aktiv{box-shadow:inset 0 -1px var(--akzent)}
+.karten{position:absolute;top:calc(100% + 10px);right:var(--rand);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:min(600px,100% - 2*var(--rand));padding:14px;background:var(--flaeche);border:1px solid var(--linie);border-radius:12px;box-shadow:0 24px 60px #000a}
+.kopf .karten a{display:block;padding:0;overflow:hidden;background:var(--grund);border:1px solid var(--linie);border-radius:8px;transition:border-color .2s}
+.kopf .karten a:hover,.kopf .karten a[aria-current]{border-color:var(--akzent);box-shadow:none}
+.kopf .karten img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.karten span{display:block;padding:12px 14px 14px;font-size:15px;line-height:1.45;color:var(--leise)}
+.karten b{display:block;font-size:17px;font-weight:500;color:var(--text)}
+/* Übersicht der Plugins: Karten nebeneinander */
+.schau.zwei{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.5vw,36px);max-width:calc(1440px + 2*var(--rand))}
+.schau.zwei a{display:flex;flex-direction:column;overflow:hidden;background:var(--flaeche);border:1px solid var(--linie);border-radius:12px;transition:border-color .2s}
+.schau.zwei a:hover{border-color:var(--akzent)}
+.schau.zwei .bild{border:0;border-bottom:1px solid var(--linie);border-radius:0;margin:0;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.schau.zwei h2{font-size:clamp(1.5rem,2.4vw,2.1rem);margin:0;padding:24px 24px 10px}
+.schau.zwei p{padding:0 24px}
+.schau.zwei span{margin-top:auto;padding:18px 24px 24px}
+@media(max-width:760px){.schau.zwei{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){
+  .karten{grid-template-columns:minmax(0,1fr)}
+  .kopf .karten a{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:center}
+}
